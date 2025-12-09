@@ -1,0 +1,2 @@
+line from Master branch
+
